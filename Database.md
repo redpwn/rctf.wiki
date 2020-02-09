@@ -2,13 +2,20 @@
 
 The database is split up into several modules. To get the full functionality, you should import the entire folder. 
 
-```
+```javascript
 const db = require("./server/database");
 ```
 
+The database functions are all promise based. 
+
 ### Authorization
 
-This is part of the `auth` module. 
+This is the `auth` module. 
+
+```javascript
+db.auth.getUser({ id: "VALID-UUID-HERE" })
+  .then(user => console.log(user))
+```
 
 #### User Object
 
