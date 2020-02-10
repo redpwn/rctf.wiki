@@ -27,7 +27,8 @@ All the functions return a user object, defined as such.
   name,        // string
   email,       // string
   division,    // string
-  password     // string
+  password,    // string
+  perms        // int
 }
 ```
 
@@ -43,7 +44,7 @@ Returns: `[User Object]`: The associated user
 
 Creates a user given all the required parameters. Note that you need to pass in a valid uuid for `id`. 
 
-Parameters: `{ id, name, email, division, password }`
+Parameters: `[User Object]`
 
 Returns: `[User Object]`: The user that got created
 
@@ -51,6 +52,6 @@ Returns: `[User Object]`: The user that got created
 
 Updates the parameters of a user with a given id. Only the `id` parameter is required to be not `undefined`. If a parameter is undefined, that parameter will not be updated. 
 
-Parameters: `{ id, name, email, division, password }`
+Parameters: `[User Object]`
 
 Returns: `[User Object]`: The updated user
