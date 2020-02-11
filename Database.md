@@ -6,7 +6,10 @@ The database is split up into several modules. To get the full functionality, yo
 const db = require("./server/database");
 ```
 
-The database functions are all promise based. 
+The database functions are all promise based. In order to use them in the route handler, use async await:
+```javascript
+const user = await db.auth.getUser({ id: "VALID-UUID-HERE" })
+```
 
 ### Authorization
 
