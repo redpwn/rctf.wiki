@@ -44,7 +44,7 @@ The `team` token can be shared with all members of the team. The `auth` token ca
 
 ## Team-based login
 ### `POST /api/v1/auth/login`
-This sends an email to the address contained in `.email`, with a token of kind `verify`. If `.register` is true, then the account must not currently exist. If `.register` is false, the account must currently exist.
+This verifies the the passed in `teamToken`. If successful, it sends the `authToken` back to the client.
 ```json
 {
   "teamToken": "abcd"
