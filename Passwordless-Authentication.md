@@ -1,7 +1,7 @@
 ## Token types
 * `auth` tokens are for direcrly authenticating against other API routes.
 * `team` tokens are intended to be shared with other team members, so that they can complete the [Team-based login](#team-based-login) flow.
-* `verify` tokens are sent to a user's email address, and are used to verify that a user controls the address. They expire after 10 minutes.
+* `verify` tokens are sent to a user's email address, and are used to verify that a user controls the address. They expire after 10 minutes, and are used in the [Registration and Verification-based Login](#registration-and-verification-based-login) flow.
 
 ## Registration and Verification-based Login
 ### `POST /api/v1/auth/submit`
