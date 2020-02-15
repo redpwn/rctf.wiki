@@ -1,9 +1,9 @@
 ## Token types
 * `auth` tokens are for direcrly authenticating against other API routes.
 * `team` tokens are intended to be shared with other team members, so that they can complete the [Team-based login](#team-based-login) flow.
-* `verify` tokens are sent to a user's email address, and are used to verify that a user controls the address. They expire after 10 minutes, and are used in the [Registration and Verification-based Login](#registration-and-verification-based-login) flow.
+* `verify` tokens are sent to a user's email address, and are used to verify that a user controls the address. They expire after 10 minutes, and are used in the [Registration and verification-based login](#registration-and-verification-based-login) flow.
 
-## Registration and Verification-based Login
+## Registration and verification-based login
 ### `POST /api/v1/auth/submit`
 This sends an email to the address contained in `.email`, with a token of kind `verify`. If `.register` is true, then the account must not currently exist. If `.register` is false, the account must currently exist.
 ```json
@@ -60,4 +60,4 @@ This sends an email to the address contained in `.email`, with a token of kind `
   }
 }
 ```
-This `auth` token is equivalent to an `auth` token obtained from the [Registration and Verification-based Login](#registration-and-verification-based-login) flow.
+This `auth` token is equivalent to an `auth` token obtained from the [Registration and verification-based login](#registration-and-verification-based-login) flow.
