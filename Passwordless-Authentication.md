@@ -10,7 +10,7 @@ This sends an email to the address contained in `.email`, with a token of kind `
 {
   "email": "example@example.com",
   "name": "team name",
-  "eligible": true,
+  "division": 0, // One of Object.values(config.divisions)
   "register": true
 }
 ```
