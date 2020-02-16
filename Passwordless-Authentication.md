@@ -6,7 +6,7 @@
 ## Registration and verification-based login
 ### `POST /api/v1/auth/submit`
 This sends an email to the address contained in `.email`, with a token of kind `verify`. If `.register` is true, then the account must not currently exist. If `.register` is false, the account must currently exist.
-```json
+```javascript
 {
   "email": "example@example.com",
   "name": "team name",
