@@ -20,3 +20,13 @@ The application is built on a PostgreSQL database. You should add the appropriat
 ```bash
 $ yarn run migrate up
 ```
+
+## Problem Data
+
+To build, simply copy the exported directory from [rDeploy](https://github.com/redpwn/rdeploy) to `config.rDeployDirectory` (defaults to `.rdeploy`). 
+
+```bash
+$ cd rdeploy
+$ python main.py build
+$ cp -r export ../rctf/.rdeploy
+```
