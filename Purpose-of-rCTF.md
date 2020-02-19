@@ -2,8 +2,9 @@
 
 We have designed rCTF with the following attributes in mind:
 
-* scalability
-  * scoreboards should be cached using redis, and all analysis should be done on the backend
+* performance
+  * all backend services should be horizontally scalable, supporting CTF events of any size
+  * time-consuming jobs should be run asynchronously, and results should be heavily cached
   * the UI should be as lightweight as possible while still looking decent
 * simplicity
   * [installations](https://get.rctf.redpwn.net/) should be as easy as running a script
