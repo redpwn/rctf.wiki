@@ -16,11 +16,14 @@
 
 ### We have also put thought into these aspects:
 
-* security
-  * we're CTF folks, (usually) we're not stupid. If you find an issue, please [report it](https://github.com/redpwn/rctf/blob/master/SECURITY.md) to us
 * integrability
   * our platform integrates with [rDeploy](https://github.com/redpwn/rdeploy) to make challenge deployments trivial
   * rCTF supports SMTP server configuration
+* high code quality
+  * all PRs require a reviewer
+  * we've discussed/debated every feature we've added before beginning to write
+* security
+  * we're CTF folks, (usually) we're not stupid. If you find an issue, please [report it](https://github.com/redpwn/rctf/blob/master/SECURITY.md) to us
 
 ## What do we think about other platforms?
 
