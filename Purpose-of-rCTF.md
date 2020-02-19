@@ -1,6 +1,6 @@
 ## Design Goals
 
-We have designed rCTF with these attributes in mind, mainly:
+### We have designed rCTF with these attributes in mind, mainly:
 
 * performance
   * all backend services should be horizontally scalable, supporting CTF events of any size
@@ -14,7 +14,7 @@ We have designed rCTF with these attributes in mind, mainly:
   * everything about your event is configurable through a config file
   * you can access data about your CTF through the [CLI management tool](https://github.com/redpwn/rctf/blob/master/install/rctf.py).
 
-We have also put thought into these aspects:
+### We have also put thought into these aspects:
 
 * security
   * we're CTF folks, (usually) we're not stupid. If you find an issue, please [report it](https://github.com/redpwn/rctf/blob/master/SECURITY.md) to us
