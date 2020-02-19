@@ -1,6 +1,6 @@
 ## Design Goals
 
-### We have designed rCTF with these attributes in mind, mainly:
+### We have designed rCTF mainly with these attributes in mind:
 
 * performance
   * all backend services should be horizontally scalable, supporting CTF events of any size
