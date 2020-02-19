@@ -1,6 +1,6 @@
 ## Design Goals
 
-We have designed rCTF with the following attributes in mind:
+We have designed rCTF with these attributes in mind, mainly:
 
 * performance
   * all backend services should be horizontally scalable, supporting CTF events of any size
@@ -14,9 +14,20 @@ We have designed rCTF with the following attributes in mind:
   * everything about your event is configurable through a config file
   * you can access data about your CTF through the [CLI management tool](https://github.com/redpwn/rctf/blob/master/install/rctf.py).
 
-## What's wrong with other platforms?
+We have also put thought into these aspects:
+
+* security
+  * we're CTF folks, (usually) we're not stupid. If you find an issue, please [report it](https://github.com/redpwn/rctf/blob/master/SECURITY.md) to us
+* integrability
+  * our platform integrates with [rDeploy](https://github.com/redpwn/rdeploy) to make challenge deployments trivial
+  * rCTF supports SMTP server configuration
+
+## What do we think about other platforms?
 
 #### CTFd
 
-* very low performance by default
-* UI is not lightweight
+* Pros
+  * very powerful; has many features
+* Cons
+  * very low performance by default
+  * UI is not lightweight
