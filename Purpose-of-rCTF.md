@@ -27,10 +27,5 @@
 
 ## What do we think about other platforms?
 
-### CTFd
-
-* Pros
-  * very powerful; has many features
-* Cons
-  * very low performance by default
-  * UI is not lightweight
+* most have very low performance by default
+* many do not have lightweight UIs
