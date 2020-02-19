@@ -27,5 +27,6 @@
 
 ## What do we think about other platforms?
 
-* most have very low performance by default
-* many do not have lightweight UIs
+* most have very low performance by default, do not cache properly, or require extensive client-side analysis
+* many have heavy UIs that strangle weak hardware or low-performance networks
+* it is often difficult to setup other platforms, and especially to deploy challenges
