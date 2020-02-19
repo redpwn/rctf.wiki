@@ -27,7 +27,7 @@
 
 ## What do we think about other platforms?
 
-#### CTFd
+### CTFd
 
 * Pros
   * very powerful; has many features
