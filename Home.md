@@ -2,8 +2,8 @@ Welcome to the rCTF wiki!
 
 ### About rCTF
 
-* [Purpose of rCTF](https://github.com/redpwn/rctf/wiki/Purpose-of-rCTF)
 * [Table of Contents](https://github.com/redpwn/rctf/wiki) _(this page!)_
+* [Purpose of rCTF](https://github.com/redpwn/rctf/wiki/Purpose-of-rCTF)
 
 ### Installations and Deployment
 
