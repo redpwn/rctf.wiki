@@ -23,7 +23,7 @@
   * all PRs require a reviewer
   * we've discussed/debated every feature we've added before beginning to write code
 * security
-  * we're CTF folks, (usually) we're not stupid. If you find an issue, please [report it](https://github.com/redpwn/rctf/blob/master/SECURITY.md) to us
+  * we're CTF folks and we (usually) aren't stupid. If you find an issue, please [report it](https://github.com/redpwn/rctf/blob/master/SECURITY.md) to us
 
 ## What do we think about other platforms?
 
