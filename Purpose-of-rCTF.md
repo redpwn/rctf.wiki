@@ -9,7 +9,7 @@
 * simplicity
   * [installations](https://get.rctf.redpwn.net/) should be as easy as running a script
   * [deployments](https://github.com/redpwn/rdeploy) should be as simple as creating YAML files
-  * [management](https://github.com/redpwn/rctf/blob/master/install/rctf.py) should be made trivial using a CLI tool
+  * [management](https://github.com/redpwn/rctf-cli) should be made trivial using a CLI tool
 * customizability
   * everything about your event is configurable through a config file
   * you can access data about your CTF through the [CLI management tool](https://github.com/redpwn/rctf/blob/master/install/rctf.py).
